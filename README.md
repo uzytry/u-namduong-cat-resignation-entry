@@ -1,8 +1,8 @@
 # The Cat's One-Line Resignation Letter
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-The%20Cat%27s%20One--Line%20Resignation%20Letter-2ea44f)](https://make.fun/c/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
-[![prize pool](https://img.shields.io/badge/prize%20pool-%242-blue)](https://make.fun/c/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
-[![deadline](https://img.shields.io/badge/deadline-20%20Dec%202026%2007%3A05%20WIB-orange)](https://make.fun/c/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
+[![make.fun · u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28.svg)](https://make.fun/c/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/uzytry/u-namduong-cat-resignation-entry/rank.svg)](https://make.fun/c/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/uzytry/u-namduong-cat-resignation-entry/reward.svg)](https://make.fun/c/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
 
 Entry for the make.fun competition
 [The Cat's One-Line Resignation Letter](https://make.fun/c/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28):
