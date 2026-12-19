@@ -14,5 +14,6 @@ if (line.includes("\n") || words > 25 || line.length < 1 || line.length > 200) {
   throw new Error(`invalid entry: ${words} words, ${line.length} chars`);
 }
 
-mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", line, "utf8");
+const outputDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+mkdirSync(outputDir, { recursive: true });
+writeFileSync(`${outputDir}/entry.txt`, line, "utf8");
